@@ -1,7 +1,32 @@
-# SpellFox
+<p align="center"><img src="screens/spellfox-icon.svg" width="96" height="96" alt="SpellFox icon"></p>
 
-SpellFox is a free Android app for practising the weekly school spelling test. A grown-up types or scans the week's words, Fizz the fox reads each one aloud in a British voice, and your child spells it on the app's own keyboard. Eight ways to practise, games, stickers and a teacher report. No adverts, no account and no internet permission.
+<h1 align="center">SpellFox</h1>
 
-Website: https://customgpter.github.io/spellfox/
+<p align="center"><b>Weekly spelling test practice for ages 5 to 11.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
-Download: https://github.com/CustomGPTer/spellfox/releases/latest/download/SpellFox.apk
+<p align="center"><a href="https://torusapps.com/spellfox/"><b>Download SpellFox APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/spellfox/privacy/">Privacy policy</a></p>
+
+<p align="center"><img src="screens/spellfox-1.webp" width="220" alt="SpellFox screen 1"> <img src="screens/spellfox-2.webp" width="220" alt="SpellFox screen 2"> <img src="screens/spellfox-3.webp" width="220" alt="SpellFox screen 3"></p>
+
+## About SpellFox
+
+SpellFox helps children practise the weekly school spelling test: type or scan the words, or pick a Year 1 to 6 National Curriculum list, and Fizz the fox reads each one aloud in a British voice. Eight ways to practise, games, stickers, a teacher report and reading help for dyslexia. It has no internet permission.
+
+## Download the SpellFox APK
+
+- **Official download:** [torusapps.com/spellfox](https://torusapps.com/spellfox/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/spellfox/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/spellfox/privacy/) and [terms of use](https://torusapps.com/spellfox/terms/).
+
+---
+
+SpellFox is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
