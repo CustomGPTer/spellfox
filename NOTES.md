@@ -1,6 +1,11 @@
-SpellFox 1.0.1 ties the app into TorusApps.com.
+SpellFox 1.0.2
 
-- More apps, Check for updates and the About page now open torusapps.com.
-- About and privacy now shows the developer, the website (torusapps.com/spellfox), the privacy policy and hello@torusapps.com.
+- Balloon Pop always offers the next letter you need.
+- Spelling tips checked for every word in the school lists, with better ones for words such as chef, eight, weight, neighbour and height.
+- Answers, tiles and half-finished word lists stay put when the screen turns, and long words scroll so the letter you're on stays in view.
+- Scanning a school sheet keeps words such as the, and, this and Monday so you can review them.
+- The daily time limit is checked before each replay, and practice time pauses when SpellFox is in the background.
+- The parent area locks after two minutes without a touch.
+- Backups are checked in full before anything is replaced.
 
-SpellFox.apk is about 152 MB, because Fizz's voice is built in. Android 10 or later. No internet permission. Installs over 1.0.0 and keeps everything.
+Installs over the earlier version and keeps everything.
